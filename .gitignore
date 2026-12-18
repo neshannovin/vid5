@@ -1,0 +1,11 @@
+bin/
+obj/
+publish/
+dist/
+selftest/
+ffmpeg_tmp/
+ffmpeg.zip
+src/BatchVideoStudio/ffmpeg/
+.vs/
+*.user
+*.suo
